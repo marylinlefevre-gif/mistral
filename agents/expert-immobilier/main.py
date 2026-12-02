@@ -290,6 +290,6 @@ agent = agents.Agent(
     instructions=INSTRUCTIONS,
     tools=[load_csv, describe_columns, filter_rows, aggregate, sample_rows],
     connectors=[agents.connector("google_drive_mcp")],
-    builtins=agents.Builtins(programmatic_tool_calling=False, subagents=False),
+    builtins=agents.Builtins(subagents=False),
     max_iterations=30,
 )

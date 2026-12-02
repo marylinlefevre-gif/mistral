@@ -4,8 +4,9 @@ Agent analyste de données conversationnel construit avec le SDK Agent de Mistra
 (`mistralai-agents`). Il lit un fichier CSV depuis le Google Drive de l'utilisateur
 via le connecteur `google_drive_mcp`, puis répond en langage naturel à l'aide d'outils
 fixes : `load_csv`, `describe_columns`, `filter_rows`, `aggregate`, `sample_rows`.
-Aucun exécution de code arbitraire n'est possible (`programmatic_tool_calling` désactivé,
-outils en `model_access="direct"`).
+L'agent n'a pas de sandbox : aucune exécution de code arbitraire sur l'hôte,
+et les données ne sont manipulées que par ces outils fixes
+(appelés directement, en `model_access="direct"`).
 
 ## Déploiement (Mistral Cloud, déploiement géré)
 
