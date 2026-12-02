@@ -1,0 +1,9 @@
+[project]
+name = "redacteur-reseaux-sociaux"
+version = "0.1.0"
+description = "Agent analyste de données conversationnel sur CSV Google Drive, déployé sur Mistral Cloud."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents==1.1.0",
+    "pandas",
+]
